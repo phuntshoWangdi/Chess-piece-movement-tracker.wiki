@@ -10,7 +10,7 @@ The project’s main goal was to detect movement of chess pieces. In order to ac
 *After the transformation, it is divided into 64 images of size 75x75 and saved into a folder named ‘img’.
 ![](https://github.com/phuntshoWangdi/Chess-piece-movement-tracker/blob/master/doc/cropped_chess_pieces.PNG?raw=true)
 
-* Then from python code MATLAB function is called which reads images in ‘img’ folder and feed into the model and the prediction is returned to python variable holding the prediction results. Base on that result small GUI is run displaying all the detected pieces. GUI is implemented using pygame.
+* Then from python code MATLAB function is called which reads images in ‘img’ folder and feed into the model and the prediction is returned to python variable holding the prediction results. Base on that result the GUI displays all the detected pieces. GUI is implemented using pygame.
 
 # Deep Learing Model Architecture
 This model was implemented and trained in MATLAB.
