@@ -1,6 +1,5 @@
 # Welcome to the Chess-piece-movement-tracker!
-The project’s main goal was to detect movement of chess pieces. In order to achieve that I scan through each of the 64 spaces using deep learning model to find out if there is a chess piece in that space and then display the result on graphical interface.
-The deep learning model identifies if the space is empty or not.
+The project’s main goal was to detect movement of chess pieces. In order to achieve that I scan the chessboard and divide it into small 64 boxes. Each of the 64 image is passed into deep learning model to find out if there is a chess piece in that space or not and then display the result on graphical interface.
 
 # Flow Chart
 ![](https://github.com/phuntshoWangdi/Chess-piece-movement-tracker/blob/master/doc/c1.PNG?raw=true)
